@@ -16,7 +16,7 @@ def fetch(url):
         r = requests.get(url, headers=HEADERS, timeout=15)
         return r
     except Exception as e:
-        print(f"❌ Error fetching {url}: {e}")
+        print(f" Error fetching {url}: {e}")
         return None
 
 
@@ -41,7 +41,7 @@ def extract_sitemap_urls(index_url):
         return [sm.find("{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text
                 for sm in root.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}sitemap")]
     except ET.ParseError:
-        print("❌ Invalid XML in sitemap index.")
+        print(" Invalid XML in sitemap index.")
         return []
 
 
@@ -80,7 +80,7 @@ def check_page(url):
 
 
 def main():
-    print(f"🔍 Fetching sitemap index: {SITEMAP_INDEX_URL}")
+    print(f" Fetching sitemap index: {SITEMAP_INDEX_URL}")
     sitemap_urls = extract_sitemap_urls(SITEMAP_INDEX_URL)
     print(f"Found {len(sitemap_urls)} sitemaps.\n")
 
@@ -111,14 +111,14 @@ def main():
             "robots_bad": len(robots_bad)
         })
 
-    print("\n📊 SUMMARY REPORT\n")
+    print("\n SUMMARY REPORT\n")
     for r in report:
         print(f"🗂 {r['sitemap']}")
         print(f"   • Encoding: {r['encoding']} | UTF-8 OK: {r['utf_ok']}")
         print(f"   • Pages Tested: {r['sample_tested']} | UTF8 Fail: {r['utf8_fail']} | Canonical Missing: {r['canon_fail']} | Robots Issues: {r['robots_bad']}")
         print()
 
-    print("✅ Audit Complete.\n")
+    print(" Audit Complete.\n")
 
 if __name__ == "__main__":
     main()

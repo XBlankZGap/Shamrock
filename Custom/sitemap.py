@@ -70,4 +70,4 @@ with open(REPORT_FILE, "w", newline="", encoding="utf-8") as f:
     for row in all_reports:
         writer.writerow(row)
 
-print(f"✅ Sitemap audit completed. Report saved to {REPORT_FILE}")
+print(f" Sitemap audit completed. Report saved to {REPORT_FILE}")

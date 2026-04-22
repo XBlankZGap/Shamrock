@@ -14,7 +14,7 @@ def fetch_xml(url):
         r.raise_for_status()
         return ET.fromstring(r.content)
     except Exception as e:
-        print(f"❌ Error fetching {url}: {e}")
+        print(f" Error fetching {url}: {e}")
         return None
 
 def extract_sitemap_links(index_url):
@@ -42,7 +42,7 @@ def extract_page_urls(sitemap_url):
     return urls
 
 def main():
-    print("🔍 Fetching sitemap index...")
+    print(" Fetching sitemap index...")
     sitemap_links = extract_sitemap_links(SITEMAP_INDEX_URL)
     print(f"Found {len(sitemap_links)} sitemap files.\n")
 
@@ -62,7 +62,7 @@ def main():
         for u in all_urls:
             writer.writerow([u])
 
-    print(f"✅ URLs saved to: {OUTPUT_FILE}")
+    print(f" URLs saved to: {OUTPUT_FILE}")
 
 if __name__ == "__main__":
     main()

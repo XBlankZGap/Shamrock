@@ -30,7 +30,7 @@ for url in urls:
         with open(file_path, "w", encoding="utf-8") as f:
             f.write(full_html)
 
-        print(f"✅ Saved: {file_path}\n")
+        print(f" Saved: {file_path}\n")
 
     except Exception as e:
-        print(f"❌ Error fetching {url}: {e}\n")
+        print(f" Error fetching {url}: {e}\n")

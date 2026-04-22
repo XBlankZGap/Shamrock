@@ -50,7 +50,7 @@ def export_to_excel(urls, filename="tech_stack_report.xlsx"):
     wb.remove(wb.active)  # remove default sheet
 
     for url in urls:
-        print(f"\n🔍 Scanning {url} ...")
+        print(f"\n Scanning {url} ...")
         tech_stack = detect_tech_stack(url)
 
         ws = wb.create_sheet(title=url.replace("https://", "").replace("http://", "")[:31])
@@ -63,7 +63,7 @@ def export_to_excel(urls, filename="tech_stack_report.xlsx"):
             ws.append(["No data found", "N/A"])
 
     wb.save(filename)
-    print(f"\n✅ All results saved to {filename}")
+    print(f"\n All results saved to {filename}")
 
 
 # ====== Example Usage ======

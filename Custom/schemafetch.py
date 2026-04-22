@@ -38,9 +38,9 @@ def extract_schemas_from_url(url):
                                 "Value": str(value)
                             })
             except Exception as e:
-                print(f"⚠️ JSON parse error on {url}: {e}")
+                print(f" JSON parse error on {url}: {e}")
     except Exception as e:
-        print(f"❌ Failed to crawl {url}: {e}")
+        print(f" Failed to crawl {url}: {e}")
 
     # Add totals for this URL
     for entry in schemas:
@@ -64,7 +64,7 @@ urls = [
 all_data = []
 
 for url in urls:
-    print(f"🔍 Crawling: {url}")
+    print(f" Crawling: {url}")
     all_data.extend(extract_schemas_from_url(url))
 
 # Convert to DataFrame and export to Excel
@@ -72,6 +72,6 @@ if all_data:
     df = pd.DataFrame(all_data)
     output_file = "structured_data_summary.xlsx"
     df.to_excel(output_file, index=False)
-    print(f"\n✅ Extraction complete! Saved to: {output_file}")
+    print(f"\n Extraction complete! Saved to: {output_file}")
 else:
     print("No structured data found.")

@@ -52,12 +52,12 @@ with pd.ExcelWriter("ShamrockLocations_SchemaType.xlsx", engine="openpyxl") as w
             if not df.empty:
                 sheet_name = name[:31]  # Excel sheet name limit
                 df.to_excel(writer, sheet_name=sheet_name, index=False)
-                print(f"✅ Saved sheet for {name}")
+                print(f" Saved sheet for {name}")
             else:
-                print(f"❌ No data to save for {name}")
+                print(f" No data to save for {name}")
 
         except requests.exceptions.RequestException as e:
-            print(f"❌ Error fetching {url}: {e}")
+            print(f" Error fetching {url}: {e}")
             df = pd.DataFrame([{"SchemaType": "Error", "Key": "Message", "Value": f"Error fetching: {e}", "Location": name}])
             df.to_excel(writer, sheet_name=name[:31], index=False)
             master_rows.append({"SchemaType": "Error", "Key": "Message", "Value": f"Error fetching: {e}", "Location": name})
@@ -66,4 +66,4 @@ with pd.ExcelWriter("ShamrockLocations_SchemaType.xlsx", engine="openpyxl") as w
     if master_rows:
         df_master = pd.DataFrame(master_rows)
         df_master.to_excel(writer, sheet_name="Master", index=False)
-        print("✅ Master sheet saved")
+        print(" Master sheet saved")

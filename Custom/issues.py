@@ -75,7 +75,7 @@ common_issues = (
 )
 common_issues.to_csv(OUTPUT_COMMON_CSV, index=False)
 
-print("✅ Done!")
+print(" Done!")
 print(f"Scores saved to {OUTPUT_SCORES_CSV}")
 print(f"Issues saved to {OUTPUT_ISSUES_CSV}")
 print(f"Common issues saved to {OUTPUT_COMMON_CSV}")

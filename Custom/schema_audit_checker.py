@@ -71,7 +71,7 @@ def main():
         "URL", "Status", "Has_Image_Schema", "Has_Local_Schema", "Schema_Types"
     ])
     out_df.to_csv(OUTPUT_FILE, index=False, encoding="utf-8")
-    print(f"\n✅ Done! Results saved to: {OUTPUT_FILE}")
+    print(f"\n Done! Results saved to: {OUTPUT_FILE}")
 
 if __name__ == "__main__":
     main()

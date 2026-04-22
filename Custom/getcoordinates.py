@@ -40,10 +40,10 @@ with open("coordinates.csv", "w", newline="", encoding="utf-8") as csvfile:
     writer.writerow(["Address", "Latitude", "Longitude", "Full Location Name"])
 
     for address in addresses:
-        print(f"🔍 Processing: {address}")
+        print(f" Processing: {address}")
         lat, lon, full = get_coordinates(address)
         writer.writerow([address, lat, lon, full])
-        print(f"✅ {address} → {lat}, {lon}")
+        print(f" {address} → {lat}, {lon}")
         time.sleep(1)  # avoid hitting rate limits
 
-print("\n✅ Done! Results saved to 'coordinates.csv'")
+print("\n Done! Results saved to 'coordinates.csv'")

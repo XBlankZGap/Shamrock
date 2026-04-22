@@ -23,16 +23,16 @@ location_pages = {
     "Wichita": "https://www.shamrockroofer.com/location/wichita/",
 }
 
-print("🔍 Checking existence of major location pages...\n")
+print(" Checking existence of major location pages...\n")
 
 for name, url in location_pages.items():
     try:
         r = requests.get(url, timeout=10)
         if r.status_code == 200:
-            print(f"✅ {name} ({url}) — OK")
+            print(f" {name} ({url}) — OK")
         elif 300 <= r.status_code < 400:
-            print(f"➡️ {name} ({url}) — Redirect ({r.status_code}) → {r.headers.get('Location')}")
+            print(f" {name} ({url}) — Redirect ({r.status_code}) → {r.headers.get('Location')}")
         else:
-            print(f"❌ {name} ({url}) — ERROR ({r.status_code})")
+            print(f" {name} ({url}) — ERROR ({r.status_code})")
     except Exception as e:
-        print(f"⚠️ {name} ({url}) — Request failed ({e})")
+        print(f" {name} ({url}) — Request failed ({e})")

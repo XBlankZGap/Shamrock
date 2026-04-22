@@ -41,11 +41,11 @@ pattern = re.compile(r"^https://www\.shamrockroofer\.com/blog/.+/.+$")  # only c
 
 # === SCRAPER ===
 for parent_url in urls:
-    print(f"🔍 Scanning {parent_url}")
+    print(f" Scanning {parent_url}")
     try:
         r = requests.get(parent_url, timeout=15, headers={'User-Agent': 'Mozilla/5.0'})
         if r.status_code != 200:
-            print(f"❌ Failed ({r.status_code})")
+            print(f" Failed ({r.status_code})")
             continue
 
         soup = BeautifulSoup(r.text, "html.parser")
@@ -60,13 +60,13 @@ for parent_url in urls:
                 })
 
     except Exception as e:
-        print(f"⚠️ Error with {parent_url}: {e}")
+        print(f" Error with {parent_url}: {e}")
 
 # === SAVE TO CSV ===
 if output_rows:
     df = pd.DataFrame(output_rows)
     df.drop_duplicates(inplace=True)
     df.to_csv("child_urls.csv", index=False)
-    print("\n✅ Done! Results saved to 'child_urls.csv'")
+    print("\n Done! Results saved to 'child_urls.csv'")
 else:
-    print("\n⚠️ No child URLs found. Check if links are dynamically loaded with JavaScript.")
+    print("\n No child URLs found. Check if links are dynamically loaded with JavaScript.")

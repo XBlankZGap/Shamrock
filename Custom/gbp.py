@@ -1,7 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-# ✅ List your URLs here
+#  List your URLs here
 urls = [
     "https://www.shamrockroofer.com/location/clinton/",
 "https://www.shamrockroofer.com/location/colorado-springs/",
@@ -43,14 +43,14 @@ def check_gbp_map_embed(url):
                 gbp_maps.append(src)
 
         if gbp_maps:
-            print(f"✅ Google Maps embed detected on {url}:")
+            print(f" Google Maps embed detected on {url}:")
             for map_url in gbp_maps:
                 print(f"   {map_url}")
         else:
-            print(f"⚠️ No Google Maps embed detected on {url}.")
+            print(f" No Google Maps embed detected on {url}.")
 
     except Exception as e:
-        print(f"❌ Error fetching {url}: {e}")
+        print(f" Error fetching {url}: {e}")
 
 def main():
     for url in urls:

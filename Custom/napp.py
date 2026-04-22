@@ -5,7 +5,7 @@ import pandas as pd
 import json
 import time
 
-# ✅ List your URLs here
+#  List your URLs here
 urls = [
     "https://www.shamrockroofer.com/location/clinton/",
 "https://www.shamrockroofer.com/location/colorado-springs/",
@@ -100,7 +100,7 @@ def main():
     all_results = []
 
     for url in urls:
-        print(f"🔍 Processing: {url}")
+        print(f" Processing: {url}")
         try:
             driver.get(url)
             time.sleep(3)  # Give page time to load JS
@@ -124,7 +124,7 @@ def main():
                     all_results.append(res)
 
         except Exception as e:
-            print(f"❌ Error processing {url}: {e}")
+            print(f" Error processing {url}: {e}")
             all_results.append({"url": url, "name": "", "street": "", "city": "",
                                 "state": "", "postal_code": "", "country": "",
                                 "phone": "", "email": "", "website": ""})
@@ -134,7 +134,7 @@ def main():
     # Save results to Excel
     df = pd.DataFrame(all_results)
     df.to_excel("localbusiness_schema_full.xlsx", index=False)
-    print("\n✅ Extraction complete! Saved to 'localbusiness_schema_full.xlsx'.")
+    print("\n Extraction complete! Saved to 'localbusiness_schema_full.xlsx'.")
 
 if __name__ == "__main__":
     main()

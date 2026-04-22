@@ -37,7 +37,7 @@ def fetch_xml(url):
         r.raise_for_status()
         return ET.fromstring(r.content)
     except Exception as e:
-        print(f"❌ Error fetching {url}: {e}")
+        print(f" Error fetching {url}: {e}")
         return None
 
 def extract_sitemap_links(index_url):
@@ -83,7 +83,7 @@ def run_url_checks(urls):
     return results
 
 def main():
-    print("🔍 Fetching all sitemap URLs...")
+    print(" Fetching all sitemap URLs...")
     sitemap_links = extract_sitemap_links(SITEMAP_INDEX_URL)
     print(f"Found {len(sitemap_links)} sitemaps.\n")
 
@@ -107,40 +107,40 @@ def main():
     for name, url in MAJOR_LOCATIONS.items():
         normalized = url.rstrip('/')
         if normalized in normalized_sitemap_urls:
-            print(f"✅ {name} — Present in sitemap")
+            print(f" {name} — Present in sitemap")
         else:
-            print(f"❌ {name} — NOT found in sitemap")
+            print(f" {name} — NOT found in sitemap")
             missing_in_sitemap.append((name, url))
 
     if missing_in_sitemap:
-        print("\n🚨 Missing Location URLs (Not in Sitemap):")
+        print("\n Missing Location URLs (Not in Sitemap):")
         for name, url in missing_in_sitemap:
             print(f"  - {name}: {url}")
     else:
-        print("\n🎯 All major location pages are included in sitemap.")
+        print("\n All major location pages are included in sitemap.")
 
     # Continue with normal URL status checks
     print("\n🚦 Checking all URLs...")
     results = run_url_checks(all_urls)
 
-    print("\n📊 Status Summary:")
+    print("\n Status Summary:")
     alive = [r for r in results if r[1] == 200]
     redirects = [r for r in results if isinstance(r[1], int) and 300 <= r[1] < 400]
     broken = [r for r in results if r[1] != 200 and not (isinstance(r[1], int) and 300 <= r[1] < 400)]
 
-    print(f"✅ Working URLs: {len(alive)}")
-    print(f"➡️ Redirected: {len(redirects)}")
-    print(f"❌ Broken or Error: {len(broken)}")
+    print(f" Working URLs: {len(alive)}")
+    print(f" Redirected: {len(redirects)}")
+    print(f" Broken or Error: {len(broken)}")
 
     if broken:
-        print("\n🚨 Broken URLs Detected:")
+        print("\n Broken URLs Detected:")
         for url, code in broken:
             # Find if it’s one of the major locations
             name = next((n for n, u in MAJOR_LOCATIONS.items() if u == url), None)
             if name:
-                print(f"  ❌ {name} ({code}) → {url}")
+                print(f"   {name} ({code}) → {url}")
             else:
-                print(f"  ❌ {code} → {url}")
+                print(f"   {code} → {url}")
 
 if __name__ == "__main__":
     main()

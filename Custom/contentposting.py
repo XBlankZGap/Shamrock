@@ -13,7 +13,7 @@ def fetch_sitemap(url):
         response.raise_for_status()
         return ET.fromstring(response.content)
     except Exception as e:
-        print(f"❌ Error fetching sitemap {url}: {e}")
+        print(f" Error fetching sitemap {url}: {e}")
         return None
 
 def parse_sitemap(url):
@@ -46,14 +46,14 @@ def parse_sitemap_index(url):
     for sitemap_tag in root.findall("ns:sitemap", namespace):
         loc = sitemap_tag.find("ns:loc", namespace)
         if loc is not None:
-            print(f"🔗 Parsing child sitemap: {loc.text}")
+            print(f" Parsing child sitemap: {loc.text}")
             pages = parse_sitemap(loc.text)
             all_pages.extend(pages)
 
     return all_pages
 
 def main():
-    print(f"🔍 Fetching all pages from sitemap index: {sitemap_index_url}")
+    print(f" Fetching all pages from sitemap index: {sitemap_index_url}")
     all_pages = parse_sitemap_index(sitemap_index_url)
 
     # Count pages per date
@@ -73,7 +73,7 @@ def main():
 
     df = pd.DataFrame(report)
     df.to_excel("sitemap_indexed_pages.xlsx", index=False)
-    print("\n✅ Report saved to 'sitemap_indexed_pages.xlsx'")
+    print("\n Report saved to 'sitemap_indexed_pages.xlsx'")
 
 if __name__ == "__main__":
     main()

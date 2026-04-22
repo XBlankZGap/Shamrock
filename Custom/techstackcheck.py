@@ -92,7 +92,7 @@ def detect_tech_stack(url):
         return detected if detected else {"Unknown / Custom"}
 
     except requests.RequestException:
-        return {"❌ Unreachable"}
+        return {" Unreachable"}
 
 # -------------------------------------
 # 3️⃣ Main execution logic
@@ -128,7 +128,7 @@ def main():
         writer = csv.DictWriter(f, fieldnames=["URL", "Technologies"])
         writer.writeheader()
         writer.writerows(results)
-    print("\n✅ Results saved to tech_stack_results.csv")
+    print("\n Results saved to tech_stack_results.csv")
 
 if __name__ == "__main__":
     main()

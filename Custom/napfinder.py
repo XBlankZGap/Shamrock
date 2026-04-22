@@ -110,4 +110,4 @@ for url in urls:
 df = pd.DataFrame(results)
 df.to_excel("schema_localbusiness_data.xlsx", index=False)
 
-print("\n✅ Extraction completed. Results saved to 'schema_localbusiness_data.xlsx'.")
+print("\n Extraction completed. Results saved to 'schema_localbusiness_data.xlsx'.")

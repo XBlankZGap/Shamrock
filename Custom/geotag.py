@@ -17,10 +17,10 @@ def ensure_jpeg(image_path):
         with Image.open(image_path) as img:
             img = img.convert("RGB")
             img.save(new_path, "JPEG")
-        print(f"🖼️ Converted '{image_path}' → '{new_path}' for EXIF compatibility.")
+        print(f" Converted '{image_path}' → '{new_path}' for EXIF compatibility.")
         return new_path
     except Exception as e:
-        print(f"❌ Could not convert image ({image_path}): {e}")
+        print(f" Could not convert image ({image_path}): {e}")
         return None
 
 
@@ -81,7 +81,7 @@ def add_geotag(image_path, lat, lon):
     """Add GPS coordinates to an image that has no geotag"""
     image_path = ensure_jpeg(image_path)
     if not image_path:
-        print("❌ Skipping geotag: conversion failed.")
+        print(" Skipping geotag: conversion failed.")
         return
 
     exif_dict = load(image_path)
@@ -110,13 +110,13 @@ def add_geotag(image_path, lat, lon):
     exif_dict["GPS"] = gps_ifd
     exif_bytes = dump(exif_dict)
     insert(exif_bytes, image_path)
-    print(f"✅ Added geotag ({lat}, {lon}) to image: {image_path}")
+    print(f" Added geotag ({lat}, {lon}) to image: {image_path}")
 
 
 def main():
     image_path = input("Enter image file path: ").strip()
     if not os.path.exists(image_path):
-        print("❌ File not found.")
+        print(" File not found.")
         return
 
     # Ensure JPEG before any EXIF operations
@@ -129,18 +129,18 @@ def main():
 
     if coords:
         lat, lon = coords
-        print(f"✅ Image is geotagged.\nLatitude: {lat}\nLongitude: {lon}")
+        print(f" Image is geotagged.\nLatitude: {lat}\nLongitude: {lon}")
         location = get_location_name(lat, lon)
-        print(f"📍 Location: {location}")
+        print(f" Location: {location}")
     else:
-        print("⚠️ Image is not geotagged.")
+        print(" Image is not geotagged.")
         add_option = input("Would you like to add GPS coordinates? (y/n): ").lower()
         if add_option == "y":
             lat = float(input("Enter latitude: "))
             lon = float(input("Enter longitude: "))
             add_geotag(image_path, lat, lon)
         else:
-            print("❌ No geotag added.")
+            print(" No geotag added.")
 
 
 if __name__ == "__main__":
