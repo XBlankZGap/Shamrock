@@ -1,0 +1,9 @@
+Intent,Keyword/Keyphrase,Total Count,Title,Meta Description,Image Alt/Aria Text,Link Title (Gap),Body (Content/Links/Schema)
+Transactional,"Shamrock" (Branded),18,0,1,"2 (in Logo Aria)",0,"15 (URL, Schema, OG)"
+Transactional,"Roofing/Roof" (Core Service),15,2,1,"2 (in Logo Aria)",0,"10+ (URLs, links, text)"
+Local,"Kansas City" (Geo-modifier),2,1,0,0,0,"1 (in navigation link)"
+Transactional,"Company/Contractor/Construction",11,1,1,"1 (in Logo Aria)",0,"8 (in links, Schema, OG)"
+Service,"Residential",2,1,1,0,0,0
+Service,"Commercial",2,1,1,0,0,0
+Service,"Repair",5,0,0,0,0,"5 (in service URLs and tags)"
+Service,"Replacement",3,0,0,0,0,"3 (in service URLs)"

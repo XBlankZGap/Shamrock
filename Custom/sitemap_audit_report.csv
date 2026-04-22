@@ -1,0 +1,25 @@
+?? Summary of Sitemap Audit (Findings & Recommendations),,,
+,,,
+Finding,What It Means,SEO Impact,Fix / Recommendation
+Encoding = ISO-8859-1 (not UTF-8),"Every sitemap was served in ISO-8859-1, but Google explicitly recommends UTF-8 encoding for XML sitemaps.",?? Medium – may cause Googlebot misreading special characters or image URLs.,"Ensure your sitemap generator or Yoast plugin outputs UTF-8. In Yoast, re-save sitemap settings or override via WordPress functions.php:"
+,,,"add_filter( 'wpseo_sitemaps_renderer_type', function( $renderer ) { $renderer->setContentType( 'application/xml; charset=UTF-8' ); return $renderer; });"
+All HTTP 200 OK ?,Server is correctly responding with status 200 for all sitemaps.,?? Good,None needed.
+Valid XML = TRUE,All sitemaps are well-formed XML according to the schema.,?? Good,None.
+URLs Found,Total URLs are fine (?1366 total).,?? Good,None.
+Old Entries,"Several sitemaps contain URLs with lastmod older than 6 months (especially page, service, location, event).","?? Medium – outdated lastmod signals stale pages, lowering crawl frequency.",Update sitemap lastmod dates when you update content. Plugins like Yoast sometimes fail to refresh them — manually “update” those pages or re-save to trigger refresh.
+Missing <image:image> and <video:video> tags,Only some posts have image entries; many URLs lack media schema.,?? Minor to Medium – reduces visibility in image search and Discover.,Add image and video schema to relevant posts using Yoast or Rank Math.
+"Missing <xhtml:link rel=""alternate""> for multilingual/localized versions",No localized URLs found (even though you have multiple locations).,?? Medium – not critical unless you target multilingual content.,"If you plan for localized/geo content, implement hreflang or subfolders per region."
+Consistent “noindex” risk check pending,Not yet verified whether all sitemap URLs return HTTP 200 and indexable tags.,?? Critical (if some are non-indexable),"You can extend your script to fetch a few URLs randomly and check <meta name=""robots"">."
+,,,
+,,,
+?? Key SEO Takeaways,,,
+,,,
+1. Convert all sitemaps to UTF-8 ? absolute must for best compliance.,,,
+,,,
+2. Ensure lastmod updates dynamically when page content changes.,,,
+,,,
+3. Add media extensions where relevant (images/videos).,,,
+,,,
+4. (Optional) Add hreflang support if you ever localize site content.,,,
+,,,
+5. Add canonical verification layer to confirm each listed URL is indexable and returns 200.,,,

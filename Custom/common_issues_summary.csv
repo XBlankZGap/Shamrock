@@ -1,0 +1,34 @@
+Issue,Occurrences
+Avoid large layout shifts,21
+Time to Interactive,21
+Background and foreground colors do not have a sufficient contrast ratio.,21
+Browser errors were logged to the console,21
+Cumulative Layout Shift,21
+First Contentful Paint,21
+Layout shift culprits,21
+LCP request discovery,21
+Largest Contentful Paint,21
+Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).,21
+Largest Contentful Paint element,21
+Serve static assets with an efficient cache policy,21
+Speed Index,21
+Reduce unused CSS,21
+Missing source maps for large first-party JavaScript,21
+Minify JavaScript,21
+Max Potential First Input Delay,21
+Serve images in next-gen formats,21
+Total Blocking Time,21
+Touch targets do not have sufficient size or spacing.,21
+Use efficient cache lifetimes,21
+Reduce unused JavaScript,21
+Preload Largest Contentful Paint image,19
+Avoid an excessive DOM size,18
+Improve image delivery,17
+Forced reflow,16
+Minimize main-thread work,6
+Avoid enormous network payloads,4
+Heading elements are not in a sequentially-descending order,4
+Page prevented back/forward cache restoration,4
+Links do not have a discernible name,4
+Document request latency,1
+Reduce initial server response time,1

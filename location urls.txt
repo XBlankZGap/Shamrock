@@ -1,0 +1,44 @@
+https://www.shamrockroofer.com/location/clinton/
+https://www.shamrockroofer.com/location/colorado-springs/
+https://www.shamrockroofer.com/location/denver/
+https://www.shamrockroofer.com/location/iowa/
+https://www.shamrockroofer.com/location/fort-smith/
+https://www.shamrockroofer.com/location/houston/
+https://www.shamrockroofer.com/location/kansas-city/
+https://www.shamrockroofer.com/location/st-louis/
+https://www.shamrockroofer.com/location/lees-summit/
+https://www.shamrockroofer.com/location/liberty/
+https://www.shamrockroofer.com/location/lincoln-ne/
+https://www.shamrockroofer.com/location/little-rock/
+https://www.shamrockroofer.com/location/nw-arkansas/
+https://www.shamrockroofer.com/location/oklahoma-city/
+https://www.shamrockroofer.com/location/omaha/
+https://www.shamrockroofer.com/location/sioux-falls/
+https://www.shamrockroofer.com/location/springfield/
+https://www.shamrockroofer.com/location/texoma/
+https://www.shamrockroofer.com/location/tulsa/
+https://www.shamrockroofer.com/location/wichita/
+
+
+locations = {
+    "Clinton": "https://www.shamrockroofer.com/location/clinton/",
+    "Colorado Springs": "https://www.shamrockroofer.com/location/colorado-springs/",
+    "Denver": "https://www.shamrockroofer.com/location/denver/",
+    "Des Moines": "https://www.shamrockroofer.com/location/iowa/",
+    "Fort Smith": "https://www.shamrockroofer.com/location/fort-smith/",
+    "Houston": "https://www.shamrockroofer.com/location/houston/",
+    "Kansas City": "https://www.shamrockroofer.com/location/kansas-city/",
+    "Lake St. Louis": "https://www.shamrockroofer.com/location/st-louis/",
+    "Lee's Summit": "https://www.shamrockroofer.com/location/lees-summit/",
+    "Liberty": "https://www.shamrockroofer.com/location/liberty/",
+    "Lincoln": "https://www.shamrockroofer.com/location/lincoln-ne/",
+    "Little Rock": "https://www.shamrockroofer.com/location/little-rock/",
+    "NW Arkansas": "https://www.shamrockroofer.com/location/nw-arkansas/",
+    "Oklahoma City": "https://www.shamrockroofer.com/location/oklahoma-city/",
+    "Omaha": "https://www.shamrockroofer.com/location/omaha/",
+    "Sioux Falls": "https://www.shamrockroofer.com/location/sioux-falls/",
+    "Springfield": "https://www.shamrockroofer.com/location/springfield/",
+    "Texoma": "https://www.shamrockroofer.com/location/texoma/",
+    "Tulsa": "https://www.shamrockroofer.com/location/tulsa/",
+    "Wichita": "https://www.shamrockroofer.com/location/wichita/"
+}

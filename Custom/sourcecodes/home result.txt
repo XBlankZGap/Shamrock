@@ -1,0 +1,8 @@
+Intent,Keyword/Keyphrase,Total Count,Title,Meta Description,Image Alt Text,Aria Image Title/Label,Link Title (Gap),H1,H2,H3,Paragraph/Body Text (Content/Links/Schema)
+Transactional,"Shamrock" (Branded),17,0,1,1,1,0,0,5,0,9
+Transactional,"Roofing/Roof" (Core Service),24,2,2,3,1,0,1,9,5,2
+Local,"Kansas City" (Geo-modifier),7,1,0,0,0,0,0,3,0,3
+Service,"Residential",8,1,1,1,0,0,1,2,3,0
+Service,"Commercial",6,1,1,1,0,0,1,2,1,0
+Service,"Repair",6,0,0,0,0,0,0,0,1,5
+Service,"Replacement",5,0,0,0,0,0,0,0,2,3

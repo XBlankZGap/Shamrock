@@ -1,0 +1,92 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://www.shamrockroofer.com/wp-content/uploads/2024/08/roof.webp",
+      "url": "https://www.shamrockroofer.com/services/roof-repair/",
+      "caption": "Roof being replaced by contractor in Overland Park",
+      "description": "Professional roof replacement service image from Shamrock Roofer",
+      "name": "Roof Replacement Image",
+      "representativeOfPage": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Shamrock Roofer"
+      },
+      "license": "https://www.shamrockroofer.com/license",
+      "copyrightHolder": {
+        "@type": "Organization",
+        "name": "Shamrock Roofer"
+      },
+      "copyrightNotice": "© 2025 Shamrock Roofer",
+      "uploadDate": "2024-08-21",
+      "thumbnailUrl": "https://www.shamrockroofer.com/wp-content/uploads/2024/08/roof-thumb.webp",
+      "inLanguage": "en-US",
+      "encodingFormat": "image/webp",
+      "width": "1200",
+      "height": "800",
+      "associatedArticle": {
+        "@type": "NewsArticle",
+        "headline": "Roof Repair in Kansas City"
+      },
+      "about": {
+        "@type": "Service",
+        "name": "Roof Replacement"
+      },
+      "mainEntityOfPage": "https://www.shamrockroofer.com/services/roof-replacement/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shamrock Roofer"
+      },
+      "isPartOf": {
+        "@type": "WebPage",
+        "url": "https://www.shamrockroofer.com/services/"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://www.shamrockroofer.com/wp-content/uploads/2024/08/gutter.webp",
+      "url": "https://www.shamrockroofer.com/services/gutter-cleaning/",
+      "caption": "Gutter cleaning in Overland Park",
+      "description": "Professional gutter cleaning service image from Shamrock Roofer",
+      "name": "Gutter Cleaning Image",
+      "representativeOfPage": false,
+      "creator": {
+        "@type": "Organization",
+        "name": "Shamrock Roofer"
+      },
+      "license": "https://www.shamrockroofer.com/license",
+      "copyrightHolder": {
+        "@type": "Organization",
+        "name": "Shamrock Roofer"
+      },
+      "copyrightNotice": "© 2025 Shamrock Roofer",
+      "uploadDate": "2024-08-22",
+      "thumbnailUrl": "https://www.shamrockroofer.com/wp-content/uploads/2024/08/gutter-thumb.webp",
+      "inLanguage": "en-US",
+      "encodingFormat": "image/webp",
+      "width": "1200",
+      "height": "800",
+      "associatedArticle": {
+        "@type": "NewsArticle",
+        "headline": "Gutter Cleaning in Kansas City"
+      },
+      "about": {
+        "@type": "Service",
+        "name": "Gutter Cleaning"
+      },
+      "mainEntityOfPage": "https://www.shamrockroofer.com/services/gutter-cleaning/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Shamrock Roofer"
+      },
+      "isPartOf": {
+        "@type": "WebPage",
+        "url": "https://www.shamrockroofer.com/services/"
+      }
+    }
+    // Add more ImageObjects here following the same structure
+  ]
+}
+</script>

@@ -1,0 +1,74 @@
+function getDailyLighthouseData() {
+  const sheetName = "Lighthouse";
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sheet = ss.getSheetByName(sheetName);
+  
+  if (!sheet) sheet = ss.insertSheet(sheetName);
+  
+  // Set headers if sheet is empty
+  if(sheet.getLastRow() === 0) {
+    sheet.appendRow(["Timestamp","URL","Strategy","Performance","Accessibility","Best Practices","SEO","FCP","LCP","CLS"]);
+  }
+
+  const urls = [
+    "https://www.shamrockroofer.com/location/clinton/",
+"https://www.shamrockroofer.com/location/colorado-springs/",
+"https://www.shamrockroofer.com/location/denver/",
+"https://www.shamrockroofer.com/location/iowa/",
+"https://www.shamrockroofer.com/location/fort-smith/",
+"https://www.shamrockroofer.com/location/houston/",
+"https://www.shamrockroofer.com/location/kansas-city/",
+"https://www.shamrockroofer.com/location/st-louis/",
+"https://www.shamrockroofer.com/location/lees-summit/",
+"https://www.shamrockroofer.com/location/liberty/",
+"https://www.shamrockroofer.com/location/lincoln-ne/",
+"https://www.shamrockroofer.com/location/little-rock/",
+"https://www.shamrockroofer.com/location/nw-arkansas/",
+"https://www.shamrockroofer.com/location/oklahoma-city/",
+"https://www.shamrockroofer.com/location/omaha/",
+"https://www.shamrockroofer.com/location/sioux-falls/",
+"https://www.shamrockroofer.com/location/springfield/",
+"https://www.shamrockroofer.com/location/texoma/",
+"https://www.shamrockroofer.com/location/tulsa/",
+"https://www.shamrockroofer.com/location/wichita/"
+    // Add more URLs here
+  ];
+
+  const API_KEY = "AIzaSyAg9ZBFhJmUtCmbW-VPkemhGqjNbXyxts8"; // Replace with your PageSpeed Insights API key
+
+  urls.forEach(url => {
+    ["mobile","desktop"].forEach(strategy => {
+      try {
+        const apiUrl = `https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=${encodeURIComponent(url)}&strategy=${strategy}&category=performance&category=accessibility&category=best-practices&category=seo&key=${API_KEY}`;
+        const response = UrlFetchApp.fetch(apiUrl);
+        const data = JSON.parse(response.getContentText());
+        const lh = data.lighthouseResult;
+
+        if (lh && lh.categories) {
+          const c = lh.categories;
+          const audits = lh.audits;
+
+          sheet.appendRow([
+            new Date(), // Timestamp
+            url,
+            strategy,
+            c.performance ? c.performance.score*100 : "N/A",
+            c.accessibility ? c.accessibility.score*100 : "N/A",
+            c["best-practices"] ? c["best-practices"].score*100 : "N/A",
+            c.seo ? c.seo.score*100 : "N/A",
+            audits["first-contentful-paint"] ? audits["first-contentful-paint"].displayValue : "N/A",
+            audits["largest-contentful-paint"] ? audits["largest-contentful-paint"].displayValue : "N/A",
+            audits["cumulative-layout-shift"] ? audits["cumulative-layout-shift"].displayValue : "N/A"
+          ]);
+        } else {
+          sheet.appendRow([new Date(), url, strategy, "Error fetching data"]);
+        }
+      } catch(e) {
+        Logger.log(`Error fetching ${url} (${strategy}): ${e}`);
+      }
+    });
+  });
+
+  // Auto-fit columns
+  sheet.autoResizeColumns(1, sheet.getLastColumn());
+}

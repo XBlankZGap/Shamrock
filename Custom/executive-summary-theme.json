@@ -1,0 +1,45 @@
+{
+  "name": "Executive Summary Theme",
+  "backgroundColor": {
+    "color": "#FFFFFF"
+  },
+  "primaryColor": {
+    "color": "#009E9D"
+  },
+  "accentColor": {
+    "color": "#004D61"
+  },
+  "textColor": {
+    "color": "#444444"
+  },
+  "fontFamily": "Poppins",
+  "chartColors": [
+    {"color": "#009E9D"},
+    {"color": "#50C8C6"},
+    {"color": "#B2E1E0"},
+    {"color": "#F2F2F2"},
+    {"color": "#666666"}
+  ],
+  "border": {
+    "color": "#009E9D"
+  },
+  "scorecard": {
+    "backgroundColor": {"color": "#009E9D"},
+    "textColor": {"color": "#FFFFFF"},
+    "borderRadius": "8px",
+    "shadow": true
+  },
+  "title": {
+    "fontSize": "22px",
+    "fontWeight": "bold",
+    "color": "#333333"
+  },
+  "subtitle": {
+    "fontSize": "16px",
+    "color": "#555555"
+  },
+  "heading": {
+    "fontSize": "18px",
+    "fontWeight": "600"
+  }
+}

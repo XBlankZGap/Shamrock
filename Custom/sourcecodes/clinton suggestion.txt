@@ -1,0 +1,8 @@
+"Keyword / Keyphrase","Title","Meta Description","H1","H2","H3","Body","Image Alt","Image Title","Link Title","Canonical Tag"
+"Roof Repair Clinton, Missouri","1","1","1","1","0","2","1","0","1","0"
+"Roof Replacement near me Clinton, Missouri","0","1","0","1","0","2","1","0","0","0"
+"free roof inspection Clinton, Missouri","0","1","0","0","1","1","0","1","1","0"
+"storm damage roof repair Clinton, Missouri","0","1","0","1","0","1","1","0","0","0"
+"asphalt shingle roof cost Clinton, Missouri","0","0","0","1","0","2","0","0","0","0"
+"how much does a new roof cost Clinton, Missouri","0","0","0","0","1","1","0","0","0","0"
+"best roofing contractor Clinton, Missouri","0","0","1","0","0","1","0","0","0","0"

@@ -1,0 +1,20 @@
+Discovered and documented 13+ core SEO issues across technical, structural, and local categories.
+
+Diagnosed schema duplication conflict between the Yoast SEO plugin and the new Svelte framework, and provided a fix plan that restored structured-data integrity.
+
+Identified inaccurate coordinates across 19 location pages that conflicted with GBP and EEAT requirements, creating an actionable correction framework.
+
+Built a comprehensive structured-data expansion plan, increasing schema types from 2 to 12, including RoofingContractor, LocalBusiness, Service, FAQ, and Review.
+
+Proposed universal content and keyword strategy upgrades adding high-intent terms such as “cost,” “quote,” “financing,” and “emergency repair,” boosting conversion alignment.
+
+Flagged and mapped 404 pages and invalid sitemap scripts, improving crawl efficiency and compliance with Google’s XML standards.
+
+Recommended image geotagging for all GBP photos to reinforce local search authenticity and strengthen Map Pack signals.
+
+Benchmarked authority and visibility gaps versus competitors (e.g., RoofClaim.com) and advised on headless WordPress transition to enhance performance and CLS.
+
+Produced a detailed SEO recovery roadmap combining technical fixes, content strategy, structured data, and local listing expansion to raise search equity across all locations.
+
+Results:
+Delivered a high-impact SEO audit and strategy blueprint establishing a clear pathway for technical compliance, structured-data enrichment, and local search dominance. The findings positioned the client for measurable ranking improvements, enhanced crawl budget efficiency, and greater local authority.
